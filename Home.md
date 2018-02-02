@@ -20,4 +20,4 @@
 # Git
 - If using Anaconda to run these examples, you will need to use git: https://git-scm.com/downloads
 - After installing git, change directories to the desired target and run: `git clone https://github.com/M6ASP/getting-started.git`
-> If using git for the first time with GitHub, run `git config  --global user.email "[email]"' and then `git config --global user.name "[Full Name]"`
+> If using git for the first time with GitHub, run `git config  --global user.email "[email]"` and `git config --global user.name "[Full Name]"`. To check the information you've entered, you can run `git config -l`
