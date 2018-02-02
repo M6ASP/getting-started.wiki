@@ -6,4 +6,7 @@
 # Create environment
 ## Using Anaconda Navigator
 - Environments > Create (in lower left) > Py2
-- add scipy, numpy, and matplotlib
+- Add scipy, numpy, and matplotlib
+
+## Using Command Line
+
