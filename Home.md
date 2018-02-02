@@ -16,6 +16,7 @@
   * Because there is a webserver running (by default at port: http://localhost:8888/), you can use whichever web browser you prefer
 
 ## Using Command Line (might need to run sudo)
+- If using Windows, launch the Anaconda prompt to start the jupyter notebook
 
 # Git
 - If using Anaconda to run these examples, you will need to use git: https://git-scm.com/downloads
