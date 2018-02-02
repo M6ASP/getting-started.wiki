@@ -8,7 +8,7 @@
 - Environments > Create (in lower left) > Py2
 - In the selector, change from "Installed" to "All":
   * search the package name
-  * check the box on the left of the target package
+  * check the box on the left of the target package if it's not checked already
   * in lower right, click apply after selecting each package
 - Repeat this process for the following packages: scipy, numpy, jupyter, and matplotlib
 - When the prompt pops up, click apply again to download the packages
