@@ -6,7 +6,11 @@
 # Create environment
 ## Using Anaconda Navigator (might need to run as administrator)
 - Environments > Create (in lower left) > Py2
-- In the selector, change from "Installed" to "All", and search the package name, check box for each package to install, in lower right, click apply after selecting each package for the following: scipy, numpy, jupyter, and matplotlib
+- In the selector, change from "Installed" to "All":
+  * search the package name
+  * check box for each package to install
+  * in lower right, click apply after selecting each package
+- Repeat this process for the following packages: scipy, numpy, jupyter, and matplotlib
 - When the prompt pops up, click apply again to download the packages
 
 ## Using Command Line (might need to run sudo)
