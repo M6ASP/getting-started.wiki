@@ -17,3 +17,6 @@
 
 ## Using Command Line (might need to run sudo)
 
+# Git
+- If using Anaconda to run these examples, you will need to use git: https://git-scm.com/downloads
+- After installing git, change directories to the desired target and run: > git clone https://github.com/M6ASP/getting-started.git
