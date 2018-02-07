@@ -22,7 +22,7 @@
   * `conda update conda` (may have to run `sudo conda update conda`)
   * Creating a virtual env: `conda create -n Py2 python=2.7.14 anaconda` and press `y` to continue (this may take a couple minutes- took me something like 20 minutes, don't need sudo)
   * Once installed: `source activate Py2`
-  * To install packages: `conda install -n Py2 scipy numpy jupyter matplotlib`
+  * To install packages: `conda install -n Py2 scipy numpy jupyter matplotlib` and then press `y` to continue
 
 # Git
 - If using Anaconda to run these examples, you will need to use git: https://git-scm.com/downloads
