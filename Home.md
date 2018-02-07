@@ -20,7 +20,7 @@
 - Follow tutorial here: http://uoa-eresearch.github.io/eresearch-cookbook/recipe/2014/11/20/conda/
   * `conda -V` will display the version if Anaconda is installed
   * `conda update conda` (may have to run `sudo conda update conda`)
-  * Creating a virtual env: `conda create -n Py2 python=2.7.14 anaconda` and press `y` to continue (this may take a couple minutes)
+  * Creating a virtual env: `conda create -n Py2 python=2.7.14 anaconda` and press `y` to continue (this may take a couple minutes- took me something like 20 minutes, don't need sudo)
   * Once installed: `source activate Py2`
   * To install packages: `conda install -n Py2 scipy numpy jupyter matplotlib`
 
