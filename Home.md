@@ -17,6 +17,7 @@
 
 ## Using Command Line (might need to run sudo)
 - If using Windows, launch the Anaconda prompt to start the jupyter notebook
+- Follow tutorial here: http://uoa-eresearch.github.io/eresearch-cookbook/recipe/2014/11/20/conda/
 
 # Git
 - If using Anaconda to run these examples, you will need to use git: https://git-scm.com/downloads
