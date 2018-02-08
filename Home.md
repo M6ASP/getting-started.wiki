@@ -15,9 +15,9 @@
 - From Home > Jupyter > launch
   * Because there is a webserver running (by default at port: http://localhost:8888/), you can use whichever web browser you prefer
 
-## Using Command Line (might need to run sudo)
+## Using Command Line
 - If using Windows, launch the Anaconda prompt to start the jupyter notebook
-- Follow tutorial here: http://uoa-eresearch.github.io/eresearch-cookbook/recipe/2014/11/20/conda/
+- Otherwise, open the command prompt/terminal and follow the following steps (referencing the tutorial here: http://uoa-eresearch.github.io/eresearch-cookbook/recipe/2014/11/20/conda/)
   * `conda -V` will display the version if Anaconda is installed
   * `conda update conda` (may have to run `sudo conda update conda`)
   * Creating a virtual env: `conda create -n Py2 python=2.7.14 anaconda` and press `y` to continue (this may take a couple minutes- took me something like 20 minutes, don't need sudo)
